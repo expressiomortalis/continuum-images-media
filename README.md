@@ -59,6 +59,7 @@ Pictures used on the event cards of [The Continuum Library](https://expressiomor
 | MEDIA-1485-1.webp | Ida Tarbell | [James E. Purdy, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Ida_M._Tarbell_crop.jpg) |
 | MEDIA-1485-2.webp | McClure's, the magazine that printed many of the reports | [McClure's Magazine, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:McCluresCoverJan1901.jpg) |
 | MEDIA-1495-1.webp | An early small cinema | [William James, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:ComiqueTheatre.jpg) |
+| MEDIA-1500-1.webp | Émile Cohl | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Emile_Cohl.jpg) |
 | MEDIA-1510-1.webp | Dadasaheb Phalke | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Phalke.jpg) |
 | MEDIA-1510-2.webp | Anna Salunke, a man who played the queen | [Phalke films (producer), Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Anna_Salunke.jpg) |
 | MEDIA-1520-1.webp | D. W. Griffith | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:David_Wark_Griffith_portrait.jpg) |
@@ -73,6 +74,7 @@ Pictures used on the event cards of [The Continuum Library](https://expressiomor
 | MEDIA-1590-2.webp | A poster for the film | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Vintage_Potemkin.jpg) |
 | MEDIA-1600-1.webp | A test of the machine in the 1920s | [H. Winfield Secor, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:John_Logie_Baird_and_mechanical_television.jpg) |
 | MEDIA-1600-2.webp | Baird with the puppet heads that he used in his tests | [Orrin Dunlap, Jr., Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:John_Logie_Baird_and_Stooky_Bill.png) |
+| MEDIA-1610-1.webp | Lotte Reiniger at work in 1922 | [N.N./Agentur Primrose Film Productions, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Lotte_Reiniger_1922.jpg) |
 | MEDIA-1630-1.webp | Philo Farnsworth | [Harris & Ewing, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Philo_T_Farnsworth.jpg) |
 | MEDIA-1660-1.webp | A poster for the film, 1927 | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:The_Jazz_Singer_1927_Poster.jpg) |
 | MEDIA-1660-2.webp | Al Jolson | [Unknown author, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Al_Jolson_-_publicity.JPG) |
@@ -163,6 +165,7 @@ Pictures used on the event cards of [The Continuum Library](https://expressiomor
 | MEDIA-2150-1.webp | Bong Joon-ho and actors of the film, 2019 | [Kinocine PARKJEAHWAN4wiki, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Parasite_(film)_director_and_cast_in_2019.jpg) |
 | MEDIA-2155-1.webp | A sign about AI at the strike | [David James Henry, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:AI_Protest_Sign_2023_WGA_Strike.jpg) |
 | MEDIA-2155-2.webp | Writers on strike outside a studio | [Chris Long, Wikimedia Commons, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Writers_Guild_of_America_strikers_outside_Warner_Brothers_Studios_(cropped).jpg) |
+| MEDIA-2157-1.webp | Gints Zilbalodis in February 2025 | [Raph_PH, Wikimedia Commons, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Gints_Zilbalodis_in_February_2,_2025.jpg) |
 | MEDIA-2160-1.webp | The team of the film | [Uthambal, Wikimedia Commons, CC0](https://commons.wikimedia.org/wiki/File:Team_Boong,_a_Manipuri_feature_film.jpg) |
 | MEDIA-2165-1.webp | The office of Reporters Without Borders in Paris | [Justice.RSF, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Siège_de_RSF.jpeg) |
 | MEDIA-2170-1.webp | Eline Van der Velden, who made the figure | [Web Summit, Wikimedia Commons, CC BY 4.0](https://commons.wikimedia.org/wiki/File:Eline_van_der_Velden_(54916813554)_(cropped).jpg) |
